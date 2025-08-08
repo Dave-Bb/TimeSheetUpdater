@@ -7,7 +7,7 @@ namespace TimesheetReminder.Tests
     [TestClass]
     public class ReminderSchedulerTests
     {
-        private ReminderScheduler _scheduler;
+        private ReminderScheduler _scheduler = null!;
 
         [TestInitialize]
         public void Setup()

@@ -1,4 +1,5 @@
 using TimesheetReminder.Models;
+using TimesheetReminder.Services;
 using System.Diagnostics;
 
 namespace TimesheetReminder.UI
@@ -31,7 +32,7 @@ namespace TimesheetReminder.UI
             this.Opacity = 0; // Start invisible for fade-in effect
             
             // Handle form activation to prevent stealing focus
-            this.ShowActivated = false;
+            // this.ShowActivated = false; // This property doesn't exist, using ShowWithoutActivation override instead
             
             // Handle escape key to dismiss
             this.KeyPreview = true;

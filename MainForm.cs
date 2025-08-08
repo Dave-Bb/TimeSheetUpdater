@@ -43,7 +43,7 @@ namespace TimesheetReminder
         {
             try
             {
-                var settings = _settingsManager?.LoadSettings();
+                var settings = _settingsManager!.LoadSettings();
                 if (settings != null && _reminderScheduler != null)
                 {
                     // Show first-run wizard if this is the first time

@@ -6,7 +6,7 @@ namespace TimesheetReminder.Tests
     [TestClass]
     public class ReminderImageTests
     {
-        private string _testImageDirectory;
+        private string _testImageDirectory = null!;
 
         [TestInitialize]
         public void Setup()

@@ -8,8 +8,8 @@ namespace TimesheetReminder.Tests
     [TestClass]
     public class SettingsManagerTests
     {
-        private SettingsManager _settingsManager;
-        private string _testSettingsPath;
+        private SettingsManager _settingsManager = null!;
+        private string _testSettingsPath = null!;
 
         [TestInitialize]
         public void Setup()

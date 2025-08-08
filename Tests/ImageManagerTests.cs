@@ -7,8 +7,8 @@ namespace TimesheetReminder.Tests
     [TestClass]
     public class ImageManagerTests
     {
-        private ImageManager _imageManager;
-        private string _testImageDirectory;
+        private ImageManager _imageManager = null!;
+        private string _testImageDirectory = null!;
 
         [TestInitialize]
         public void Setup()

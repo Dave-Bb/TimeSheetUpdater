@@ -6,7 +6,8 @@
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <ApplicationIcon>icon.ico</ApplicationIcon>
+    <StartupObject>TimesheetReminder.Program</StartupObject>
+
     <AssemblyTitle>Timesheet Reminder</AssemblyTitle>
     <AssemblyDescription>Simple timesheet reminder application with customizable images and scheduling</AssemblyDescription>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>

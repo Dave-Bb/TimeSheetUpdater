@@ -9,7 +9,7 @@ namespace TimesheetReminder.UI
     {
         private readonly SettingsManager _settingsManager;
         private readonly ImageManager _imageManager;
-        private ReminderSettings _currentSettings;
+        private ReminderSettings _currentSettings = null!;
 
         // UI Controls
         private TabControl? _tabControl;

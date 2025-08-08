@@ -8,8 +8,7 @@ namespace TimesheetReminder.Tests
     [TestClass]
     public class SettingsIntegrationTests
     {
-        private string _testDirectory;
-        private string _originalAppDataPath;
+        private string _testDirectory = null!;
 
         [TestInitialize]
         public void Setup()
@@ -96,7 +95,7 @@ namespace TimesheetReminder.Tests
                 ReminderTime = new TimeSpan(25, 0, 0), // Invalid time > 24 hours
                 WeeklyDay = null, // Missing required day for weekly frequency
                 CustomMessage = "", // Empty message
-                ReminderImages = null // Null collection
+                ReminderImages = null! // Null collection
             };
 
             // Act

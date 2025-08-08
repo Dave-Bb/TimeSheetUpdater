@@ -6,8 +6,7 @@ namespace TimesheetReminder.Tests
     [TestClass]
     public class LoggingServiceTests
     {
-        private string _originalLogPath;
-        private string _testLogPath;
+        private string _testLogPath = null!;
 
         [TestInitialize]
         public void Setup()

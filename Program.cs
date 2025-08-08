@@ -1,5 +1,7 @@
+using System;
+using System.Threading;
+using System.Windows.Forms;
 using TimesheetReminder.Utils;
-using TimesheetReminder.Services;
 using TimesheetReminder.Services;
 
 namespace TimesheetReminder

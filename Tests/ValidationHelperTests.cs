@@ -59,7 +59,7 @@ namespace TimesheetReminder.Tests
         public void IsValidUrl_WithNull_ReturnsFalse()
         {
             // Act
-            var result = ValidationHelper.IsValidUrl(null);
+            var result = ValidationHelper.IsValidUrl(null!);
 
             // Assert
             Assert.IsFalse(result);
